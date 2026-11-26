@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Student Information</title>
+</head>
+<body>
+  <h2 id="heading"></h2>
+  <div id="studentinfo"></div>
+
+  <script>
+    let studentName = "Adam Afridi";
+    let rollNumber = "2601623";
+    const department = "Software Engineering";
+    let semester = "1st";
+
+    document.getElementById("heading").innerHTML = "Student Information";
+    document.getElementById("studentinfo").innerHTML =
+      "<p><strong>Name:</strong> " + studentName + "</p>" +
+      "<p><strong>Roll Number:</strong> " + rollNumber + "</p>" +
+      "<p><strong>Department:</strong> " + department + "</p>" +
+      "<p><strong>Semester:</strong> " + semester + "</p>";
+  </script>
+</body>
+</html>
